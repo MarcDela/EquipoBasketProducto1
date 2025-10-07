@@ -1,0 +1,35 @@
+
+
+
+/* Estilo general del header */
+.header {
+    height: 150px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #0a0a0a00; /* fondo transparente */
+}
+
+/* Tipografía */
+.titulo {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 5rem;
+  letter-spacing: 4px;
+  margin: 0;
+}
+
+/* Modificaciones para la palabra "Equipo" */
+.header1 {
+  color: #ff8411b7; /* naranja tipo balón */
+}
+
+/* Modificaciones para la palabra "Basket" */
+.header2 {
+  color: #0e70f1; /* azul eléctrico */
+}
+
+/* (Opcional) Efecto de brillo al pasar el ratón por encima de las palabras */
+.titulo span:hover {
+  filter: brightness(1.5);
+  transition: 0.3s;
+}

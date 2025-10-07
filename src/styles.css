@@ -1,0 +1,12 @@
+/* You can add global styles to this file, and also import other style files */
+
+/* Estilo para el fondo de pantalla */
+html, body {
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  background: 
+    linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.7)),  /* Añade un oscurecedor para hacer más visible el contenido de la app */
+    url('/fondo_cancha_oscura.jpg') center center / cover no-repeat fixed;
+  font-family: 'Bebas Neue', sans-serif;
+}

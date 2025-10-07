@@ -1,0 +1,29 @@
+.jugador-card { 
+    width: 225px;
+    flex: 0 0 auto; /* Evita que se encoja */
+    border-radius: 7px;
+    border-color: #ff922bcc;
+    background-color: #b8b8b8;
+    transition: transform 0.3s ease; /*Transicion suave de tamaño*/
+    cursor: pointer; /*Cambiamos el cursor para indicar que es un boton*/
+}
+
+.jugador-card:hover {
+    transform: scale(1.1); /* aumenta tamaño al 110% */
+    z-index: 10; /* para que sobresalga sobre las demás cartas */
+}
+
+.jugador-header {
+    color:#ffffffcc;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 4rem;
+}
+.jugador-card img {
+    width: 100%;
+    height: 275px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+

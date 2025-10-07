@@ -1,0 +1,13 @@
+<div class="container mt-4">
+  <h2 class="jugador-header mb-4">Jugadores</h2>
+  
+  <div class="d-flex flex-wrap justify-content-center">
+    <div class="card jugador-card m-2" *ngFor="let jugador of jugadores">
+      <img [src]="jugador.foto" class="card-img-top" alt="{{jugador.nombre}}">
+      <div class="card-body text-center">
+        <h5 class="card-title">{{ jugador.nombre }}</h5>
+        <p class="card-text">{{ jugador.posicion }}</p>
+      </div>
+    </div>
+  </div>
+</div>
